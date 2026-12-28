@@ -1,0 +1,1 @@
+# Task-No.-3-Polymorphism-and-magic-methods
